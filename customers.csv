@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,city,state,country,signup_date
+1001,Aarav,Sharma,aarav.sharma@example.com,Bengaluru,Karnataka,India,2025-01-12
+1002,Diya,Patel,diya.patel@example.com,Ahmedabad,Gujarat,India,2025-02-03
+1003,Vivaan,Rao,vivaan.rao@example.com,Hyderabad,Telangana,India,2025-02-18
+1004,Anaya,Iyer,anaya.iyer@example.com,Chennai,Tamil Nadu,India,2025-03-01
+1005,Arjun,Mehta,arjun.mehta@example.com,Mumbai,Maharashtra,India,2025-03-15
+1006,Sara,Wilson,sara.wilson@example.com,Austin,Texas,USA,2025-04-02
+1007,Ethan,Brown,ethan.brown@example.com,Seattle,Washington,USA,2025-04-20
+1008,Olivia,Martin,olivia.martin@example.com,London,England,UK,2025-05-09
+1009,Noah,Garcia,noah.garcia@example.com,Madrid,Community of Madrid,Spain,2025-05-22
+1010,Emma,Nguyen,emma.nguyen@example.com,Sydney,New South Wales,Australia,2025-06-07
